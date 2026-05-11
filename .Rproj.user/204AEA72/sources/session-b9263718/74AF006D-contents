@@ -1,0 +1,12 @@
+---
+title: "Example"
+author: "Amisha Vatsa"
+format: html
+editor: visual
+---
+
+## Introduction
+
+This is a simple Quarto document created for the Git workflow guide. It demonstrates that the project renders correctly before version control is set up.
+
+
