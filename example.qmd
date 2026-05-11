@@ -13,9 +13,10 @@ This is a simple Quarto document created for the Git workflow guide. It demonstr
 
 ```{r}
 
-# Mean speed of the built-in cars dataset
+# A basic summary and the mean speed of the built-in cars dataset
 
+summary(cars$speed)
 mean(cars$speed)
+
 ```
 
-This mean speed in the 'cars' dataset is 'r mean(cars\$speed)' mph.
