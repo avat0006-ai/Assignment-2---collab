@@ -9,4 +9,13 @@ editor: visual
 
 This is a simple Quarto document created for the Git workflow guide. It demonstrates that the project renders correctly before version control is set up.
 
+## Analysis
 
+```{r}
+
+# A basic summary of the built-in cars dataset
+
+summary(cars$speed)
+```
+
+This mean speed in the 'cars' dataset is 'r mean(cars\$speed)' mph.
